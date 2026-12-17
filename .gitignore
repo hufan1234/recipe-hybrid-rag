@@ -1,0 +1,38 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.secret
+
+# Vector index & evaluation caches
+vector_index/
+evaluation/cache/
+*.faiss
+*.pkl
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+ENV/
+
+# Models & local caches
+models/
+.cache/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+logs/
+.DS_Store
+Thumbs.db

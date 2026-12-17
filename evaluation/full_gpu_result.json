@@ -1,0 +1,1769 @@
+{
+  "configs": [
+    {
+      "name": "6. + Cross-Encoder Rerank (Full Improved)",
+      "overall": {
+        "hit@1": 0.95,
+        "hit@3": 0.9666666666666667,
+        "hit@5": 0.9666666666666667,
+        "recall@3": 0.743373015873016,
+        "recall@5": 0.7637830687830688,
+        "capped_recall@3": 0.9027777777777778,
+        "capped_recall@5": 0.8255555555555555,
+        "precision@3": 0.7416666666666667,
+        "mrr@5": 0.9583333333333334,
+        "ndcg@3": 0.9139373461378107,
+        "ndcg@5": 0.8604114388760187,
+        "latency_ms": 100.19835000178621,
+        "filter_match@3": 1.0
+      },
+      "by_category": {
+        "detail": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.6555555555555556,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "latency_ms": 171.21670000099888
+        },
+        "ingredient_step": {
+          "hit@1": 0.9333333333333333,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.4666666666666667,
+          "mrr@5": 0.9666666666666667,
+          "ndcg@3": 0.9753953169047639,
+          "ndcg@5": 0.9753953169047639,
+          "latency_ms": 82.22175999544561
+        },
+        "semantic_recommend": {
+          "hit@1": 0.8666666666666667,
+          "hit@3": 0.8666666666666667,
+          "hit@5": 0.8666666666666667,
+          "recall@3": 0.42936507936507934,
+          "recall@5": 0.43492063492063493,
+          "capped_recall@3": 0.7222222222222222,
+          "capped_recall@5": 0.5411111111111111,
+          "precision@3": 0.8666666666666667,
+          "mrr@5": 0.8666666666666667,
+          "ndcg@3": 0.7626633585139044,
+          "ndcg@5": 0.6361357640112926,
+          "latency_ms": 78.03216001096492
+        },
+        "metadata_filter": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.5441269841269841,
+          "recall@5": 0.6202116402116402,
+          "capped_recall@3": 0.888888888888889,
+          "capped_recall@5": 0.7611111111111111,
+          "precision@3": 0.9777777777777777,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.9176907091325748,
+          "ndcg@5": 0.8301146745880179,
+          "latency_ms": 69.32277999973546,
+          "filter_match@3": 1.0
+        }
+      },
+      "per_query": [
+        {
+          "id": "D01",
+          "category": "detail",
+          "query": "宫保鸡丁怎么做？",
+          "retrieved_dishes": [
+            "宫保鸡丁"
+          ],
+          "ground_truth_dishes": [
+            "宫保鸡丁"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 1271.6412000008859
+        },
+        {
+          "id": "D02",
+          "category": "detail",
+          "query": "戚风蛋糕怎么烤才容易成功？",
+          "retrieved_dishes": [
+            "戚风蛋糕"
+          ],
+          "ground_truth_dishes": [
+            "戚风蛋糕"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 115.6619000248611
+        },
+        {
+          "id": "D03",
+          "category": "detail",
+          "query": "煎牛排的详细步骤是什么？",
+          "retrieved_dishes": [
+            "牛排",
+            "罗宋汤"
+          ],
+          "ground_truth_dishes": [
+            "牛排"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 115.18289998639375
+        },
+        {
+          "id": "D04",
+          "category": "detail",
+          "query": "基础牛奶面包完整制作流程是什么？",
+          "retrieved_dishes": [
+            "基础牛奶面包"
+          ],
+          "ground_truth_dishes": [
+            "基础牛奶面包"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 129.3578000040725
+        },
+        {
+          "id": "D05",
+          "category": "detail",
+          "query": "咖喱炒蟹的详细做法是什么？",
+          "retrieved_dishes": [
+            "咖喱炒蟹",
+            "日式咖喱饭"
+          ],
+          "ground_truth_dishes": [
+            "咖喱炒蟹"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 81.38529997086152
+        },
+        {
+          "id": "D06",
+          "category": "detail",
+          "query": "鱼香肉丝怎么炒才正宗？",
+          "retrieved_dishes": [
+            "鱼香肉丝",
+            "香干肉丝"
+          ],
+          "ground_truth_dishes": [
+            "鱼香肉丝"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 48.99969999678433
+        },
+        {
+          "id": "D07",
+          "category": "detail",
+          "query": "糖醋排骨的具体做法和步骤？",
+          "retrieved_dishes": [
+            "糖醋排骨"
+          ],
+          "ground_truth_dishes": [
+            "糖醋排骨"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 95.74339998653159
+        },
+        {
+          "id": "D08",
+          "category": "detail",
+          "query": "水煮鱼怎么制作？",
+          "retrieved_dishes": [
+            "水煮鱼"
+          ],
+          "ground_truth_dishes": [
+            "水煮鱼"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 111.00430000806227
+        },
+        {
+          "id": "D09",
+          "category": "detail",
+          "query": "可乐鸡翅详细步骤是什么？",
+          "retrieved_dishes": [
+            "可乐鸡翅",
+            "空气炸锅鸡翅中",
+            "烤鸡翅"
+          ],
+          "ground_truth_dishes": [
+            "可乐鸡翅"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 87.66459999606013
+        },
+        {
+          "id": "D10",
+          "category": "detail",
+          "query": "提拉米苏不用烤箱怎么做？",
+          "retrieved_dishes": [
+            "提拉米苏",
+            "披萨饼皮",
+            "无厨师机蜂蜜面包"
+          ],
+          "ground_truth_dishes": [
+            "提拉米苏"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 94.83100002398714
+        },
+        {
+          "id": "D11",
+          "category": "detail",
+          "query": "皮蛋瘦肉粥用电饭锅怎么煮？",
+          "retrieved_dishes": [
+            "皮蛋瘦肉粥"
+          ],
+          "ground_truth_dishes": [
+            "皮蛋瘦肉粥"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 74.23659996129572
+        },
+        {
+          "id": "D12",
+          "category": "detail",
+          "query": "地三鲜怎么烧才好吃？",
+          "retrieved_dishes": [
+            "地三鲜",
+            "蚝油三鲜菇"
+          ],
+          "ground_truth_dishes": [
+            "地三鲜"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 83.31110002472997
+        },
+        {
+          "id": "D13",
+          "category": "detail",
+          "query": "油焖大虾的详细教程是什么？",
+          "retrieved_dishes": [
+            "油焖大虾",
+            "蒜香黄油虾",
+            "黄油煎虾"
+          ],
+          "ground_truth_dishes": [
+            "油焖大虾"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 65.42170001193881
+        },
+        {
+          "id": "D14",
+          "category": "detail",
+          "query": "麻婆豆腐怎么做出特色风味？",
+          "retrieved_dishes": [
+            "麻婆豆腐",
+            "凉拌豆腐"
+          ],
+          "ground_truth_dishes": [
+            "麻婆豆腐"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 98.6399000394158
+        },
+        {
+          "id": "D15",
+          "category": "detail",
+          "query": "手抓饼在家怎么从零和面制作？",
+          "retrieved_dishes": [
+            "手抓饼",
+            "烙饼",
+            "苏格兰蛋"
+          ],
+          "ground_truth_dishes": [
+            "手抓饼"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 95.16909997910261
+        },
+        {
+          "id": "I01",
+          "category": "ingredient_step",
+          "query": "做咖喱炒蟹需要准备哪些食材？每份用量是多少？",
+          "retrieved_dishes": [
+            "咖喱炒蟹",
+            "日式咖喱饭",
+            "示例菜"
+          ],
+          "ground_truth_dishes": [
+            "咖喱炒蟹"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 91.5528999757953
+        },
+        {
+          "id": "I02",
+          "category": "ingredient_step",
+          "query": "戚风蛋糕6寸配方需要多少鸡蛋、低筋面粉和白糖？",
+          "retrieved_dishes": [
+            "戚风蛋糕",
+            "英式司康"
+          ],
+          "ground_truth_dishes": [
+            "戚风蛋糕"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 116.00490001728758
+        },
+        {
+          "id": "I03",
+          "category": "ingredient_step",
+          "query": "微波葱姜黑鳕鱼需要用到什么工具和多少ml酱油？",
+          "retrieved_dishes": [
+            "微波葱姜黑鳕鱼"
+          ],
+          "ground_truth_dishes": [
+            "微波葱姜黑鳕鱼"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 66.2912999978289
+        },
+        {
+          "id": "I04",
+          "category": "ingredient_step",
+          "query": "凉拌金针菇要焯水煮几分钟？调味料有哪些？",
+          "retrieved_dishes": [
+            "凉拌金针菇",
+            "金针菇汤"
+          ],
+          "ground_truth_dishes": [
+            "凉拌金针菇"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 76.33690000511706
+        },
+        {
+          "id": "I05",
+          "category": "ingredient_step",
+          "query": "酸辣土豆丝怎么防止炒的时候粘在一起？",
+          "retrieved_dishes": [
+            "酸辣土豆丝",
+            "蚂蚁上树",
+            "螺蛳粉"
+          ],
+          "ground_truth_dishes": [
+            "酸辣土豆丝"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 55.43369997758418
+        },
+        {
+          "id": "I06",
+          "category": "ingredient_step",
+          "query": "番茄牛肉蛋花汤的牛肉要怎么腌制？需要多少克牛肉？",
+          "retrieved_dishes": [
+            "番茄牛肉蛋花汤",
+            "西红柿牛腩"
+          ],
+          "ground_truth_dishes": [
+            "番茄牛肉蛋花汤"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 100.0293999677524
+        },
+        {
+          "id": "I07",
+          "category": "ingredient_step",
+          "query": "做奶茶的时候红茶包要用多少沸水冲泡、等待多长时间？",
+          "retrieved_dishes": [
+            "奶茶",
+            "泰国手标红茶"
+          ],
+          "ground_truth_dishes": [
+            "奶茶"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 80.39780001854524
+        },
+        {
+          "id": "I08",
+          "category": "ingredient_step",
+          "query": "杨枝甘露里用什么代替西谷米？需要浸泡多久？",
+          "retrieved_dishes": [
+            "杨枝甘露",
+            "酒酿醪糟",
+            "桂圆红枣粥",
+            "银耳莲子粥"
+          ],
+          "ground_truth_dishes": [
+            "杨枝甘露"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 62.00079998234287
+        },
+        {
+          "id": "I09",
+          "category": "ingredient_step",
+          "query": "空气炸锅鸡翅中需要设置多少度烤多久？",
+          "retrieved_dishes": [
+            "甜辣烤全翅",
+            "空气炸锅鸡翅中",
+            "烤鸡翅"
+          ],
+          "ground_truth_dishes": [
+            "空气炸锅鸡翅中"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 0.5,
+          "ndcg@3": 0.6309297535714575,
+          "ndcg@5": 0.6309297535714575,
+          "filter_match@3": 1.0,
+          "latency_ms": 73.8370000035502
+        },
+        {
+          "id": "I10",
+          "category": "ingredient_step",
+          "query": "空气炸锅羊排腌制和下锅各需要几分钟？用什么调味料？",
+          "retrieved_dishes": [
+            "空气炸锅羊排",
+            "萝卜炖羊排"
+          ],
+          "ground_truth_dishes": [
+            "空气炸锅羊排"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 84.26889998372644
+        },
+        {
+          "id": "I11",
+          "category": "ingredient_step",
+          "query": "地三鲜里的土豆和茄子分别要煎炸多长时间？",
+          "retrieved_dishes": [
+            "地三鲜",
+            "茄子炖土豆"
+          ],
+          "ground_truth_dishes": [
+            "地三鲜"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 101.80220002075657
+        },
+        {
+          "id": "I12",
+          "category": "ingredient_step",
+          "query": "简易红烧肉一份用多少五花肉和开水？为什么要冷冻五花肉？",
+          "retrieved_dishes": [
+            "简易红烧肉",
+            "南派红烧肉",
+            "湖南家常红烧肉"
+          ],
+          "ground_truth_dishes": [
+            "简易红烧肉"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 86.56980004161596
+        },
+        {
+          "id": "I13",
+          "category": "ingredient_step",
+          "query": "提拉米苏里马斯卡彭芝士、浓缩咖啡和朗姆酒各自用量是多少？",
+          "retrieved_dishes": [
+            "提拉米苏",
+            "菠萝咖啡特调",
+            "金汤力"
+          ],
+          "ground_truth_dishes": [
+            "提拉米苏"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.3333333333333333,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 57.747200015001
+        },
+        {
+          "id": "I14",
+          "category": "ingredient_step",
+          "query": "基础牛奶面包可以用低筋面粉吗？为什么不建议用复方奶粉？",
+          "retrieved_dishes": [
+            "基础牛奶面包",
+            "戚风蛋糕"
+          ],
+          "ground_truth_dishes": [
+            "基础牛奶面包"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 112.73529997561127
+        },
+        {
+          "id": "I15",
+          "category": "ingredient_step",
+          "query": "微波炉蛋糕为什么必须加泡打粉？面粉和泡打粉各多少克？",
+          "retrieved_dishes": [
+            "微波炉蛋糕",
+            "英式司康"
+          ],
+          "ground_truth_dishes": [
+            "微波炉蛋糕"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 0.5,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 68.31829994916916
+        },
+        {
+          "id": "S01",
+          "category": "semantic_recommend",
+          "query": "只有微波炉的话，有什么快手早餐或点心可以做？",
+          "retrieved_dishes": [
+            "微波炉荷包蛋",
+            "微波炉蛋糕",
+            "牛奶燕麦"
+          ],
+          "ground_truth_dishes": [
+            "太阳蛋",
+            "微波炉腊肠煲仔饭",
+            "微波炉荷包蛋",
+            "微波炉蛋糕",
+            "无厨师机蜂蜜面包",
+            "日式咖喱饭",
+            "日式肥牛丼饭",
+            "牛奶燕麦",
+            "玛格丽特饼干"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.3333333333333333,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.6,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.7227265726449519,
+          "filter_match@3": 1.0,
+          "latency_ms": 91.82550001423806
+        },
+        {
+          "id": "S02",
+          "category": "semantic_recommend",
+          "query": "家里买了空气炸锅，想做羊排或鸡翅类的肉食菜谱",
+          "retrieved_dishes": [
+            "空气炸锅鸡翅中",
+            "空气炸锅羊排"
+          ],
+          "ground_truth_dishes": [
+            "空气炸锅照烧鸡饭",
+            "空气炸锅羊排",
+            "空气炸锅鸡翅中"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6666666666666666,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.6666666666666666,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.7653606369886217,
+          "filter_match@3": 1.0,
+          "latency_ms": 54.042200034018606
+        },
+        {
+          "id": "S03",
+          "category": "semantic_recommend",
+          "query": "想吃咖喱味的料理，有哪些海鲜或牛肉菜谱可选？",
+          "retrieved_dishes": [
+            "巴基斯坦牛肉咖喱",
+            "日式咖喱饭",
+            "咖喱肥牛"
+          ],
+          "ground_truth_dishes": [
+            "咖喱炒蟹",
+            "咖喱肥牛",
+            "巴基斯坦牛肉咖喱",
+            "日式咖喱饭"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.75,
+          "recall@5": 0.75,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.75,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8318724637288826,
+          "filter_match@3": 1.0,
+          "latency_ms": 76.03529997868463
+        },
+        {
+          "id": "S04",
+          "category": "semantic_recommend",
+          "query": "冰箱里只剩西葫芦和鸡蛋了，能做什么菜？",
+          "retrieved_dishes": [
+            "西葫芦炒鸡蛋"
+          ],
+          "ground_truth_dishes": [
+            "西葫芦炒鸡蛋",
+            "韩式拌饭"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.5,
+          "recall@5": 0.5,
+          "capped_recall@3": 0.5,
+          "capped_recall@5": 0.5,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.6131471927654584,
+          "ndcg@5": 0.6131471927654584,
+          "filter_match@3": 1.0,
+          "latency_ms": 81.80200000060722
+        },
+        {
+          "id": "S05",
+          "category": "semantic_recommend",
+          "query": "家里有很多豆腐，想做一道下饭菜或者豆腐汤",
+          "retrieved_dishes": [
+            "凉拌豆腐",
+            "麻婆豆腐"
+          ],
+          "ground_truth_dishes": [
+            "凉拌豆腐",
+            "昂刺鱼豆腐汤",
+            "脆皮豆腐",
+            "葱煎豆腐",
+            "西红柿豆腐汤羹",
+            "金针菇日本豆腐煲",
+            "鳊鱼炖豆腐",
+            "麻婆豆腐"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.25,
+          "recall@5": 0.25,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.4,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.5531464700081437,
+          "filter_match@3": 1.0,
+          "latency_ms": 83.29730003606528
+        },
+        {
+          "id": "S06",
+          "category": "semantic_recommend",
+          "query": "买了些黑虎虾或大虾，有什么家常虾类菜谱推荐？",
+          "retrieved_dishes": [
+            "蒜香黄油虾",
+            "油焖大虾",
+            "芥末罗氏虾"
+          ],
+          "ground_truth_dishes": [
+            "小龙虾",
+            "干煎阿根廷红虾",
+            "油焖大虾",
+            "白灼虾",
+            "芥末罗氏虾",
+            "芥末黄油罗氏虾",
+            "蒜蓉虾",
+            "蒜香黄油虾",
+            "黄油煎虾"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.3333333333333333,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.6,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.7227265726449519,
+          "filter_match@3": 1.0,
+          "latency_ms": 66.76640000659972
+        },
+        {
+          "id": "S07",
+          "category": "semantic_recommend",
+          "query": "想吃鸡翅，有哪些不同口味的做法？",
+          "retrieved_dishes": [
+            "可乐鸡翅",
+            "烤鸡翅"
+          ],
+          "ground_truth_dishes": [
+            "可乐鸡翅",
+            "烤鸡翅",
+            "空气炸锅鸡翅中"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6666666666666666,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.6666666666666666,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.7653606369886217,
+          "filter_match@3": 1.0,
+          "latency_ms": 86.95940003963187
+        },
+        {
+          "id": "S08",
+          "category": "semantic_recommend",
+          "query": "家里买了茄子，有哪些家常茄子做法？",
+          "retrieved_dishes": [
+            "炒茄子",
+            "红烧茄子",
+            "蒲烧茄子"
+          ],
+          "ground_truth_dishes": [
+            "炒茄子",
+            "烤茄子",
+            "红烧茄子",
+            "茄子炖土豆",
+            "茄子肉煎饼",
+            "蒲烧茄子",
+            "鱼香茄子"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.42857142857142855,
+          "recall@5": 0.42857142857142855,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.6,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.7227265726449519,
+          "filter_match@3": 1.0,
+          "latency_ms": 68.39720002608374
+        },
+        {
+          "id": "S09",
+          "category": "semantic_recommend",
+          "query": "买了一块猪排骨，除了炖汤还能怎么做？",
+          "retrieved_dishes": [
+            "陈皮排骨汤",
+            "陈皮排骨汤",
+            "玉米排骨汤"
+          ],
+          "ground_truth_dishes": [
+            "土豆炖排骨",
+            "糖醋排骨",
+            "酱排骨",
+            "醉排骨"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "capped_recall@3": 0.0,
+          "capped_recall@5": 0.0,
+          "precision@3": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@3": 0.0,
+          "ndcg@5": 0.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 75.3827000153251
+        },
+        {
+          "id": "S10",
+          "category": "semantic_recommend",
+          "query": "夏天想喝加冰块的清爽冷饮或特调饮品，有哪些推荐？",
+          "retrieved_dishes": [
+            "杨枝甘露",
+            "长岛冰茶",
+            "Mojito莫吉托",
+            "百香果橙子特调"
+          ],
+          "ground_truth_dishes": [
+            "Mojito莫吉托",
+            "冰粉",
+            "可乐桶",
+            "杨枝甘露",
+            "泰国手标红茶",
+            "海边落日",
+            "百香果橙子特调",
+            "耙耙柑茶",
+            "菠萝咖啡特调",
+            "金汤力",
+            "金菲士",
+            "长岛冰茶"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.25,
+          "recall@5": 0.3333333333333333,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.8,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8687949224876582,
+          "filter_match@3": 1.0,
+          "latency_ms": 82.41180004552007
+        },
+        {
+          "id": "S11",
+          "category": "semantic_recommend",
+          "query": "手头有淡奶油，能做什么甜品或汤？",
+          "retrieved_dishes": [
+            "芋泥雪媚娘",
+            "酸奶意式奶冻",
+            "咖啡椰奶冻"
+          ],
+          "ground_truth_dishes": [
+            "咖啡椰奶冻",
+            "奥利奥冰淇淋",
+            "奶油蘑菇汤",
+            "烤蛋挞",
+            "芋泥雪媚娘",
+            "英式司康",
+            "酸奶意式奶冻"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.42857142857142855,
+          "recall@5": 0.42857142857142855,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.6,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.7227265726449519,
+          "filter_match@3": 1.0,
+          "latency_ms": 117.3605999792926
+        },
+        {
+          "id": "S12",
+          "category": "semantic_recommend",
+          "query": "买了一盒马斯卡彭芝士或奶酪，有什么菜谱用到它？",
+          "retrieved_dishes": [
+            "提拉米苏",
+            "奶酪培根通心粉"
+          ],
+          "ground_truth_dishes": [
+            "奶酪培根通心粉",
+            "提拉米苏",
+            "英式司康"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6666666666666666,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.6666666666666666,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.7653606369886217,
+          "filter_match@3": 1.0,
+          "latency_ms": 60.80840004142374
+        },
+        {
+          "id": "S13",
+          "category": "semantic_recommend",
+          "query": "用速冻饺子或速冻馄饨，怎么煮更好吃？",
+          "retrieved_dishes": [
+            "速冻馄饨",
+            "速冻水饺"
+          ],
+          "ground_truth_dishes": [
+            "速冻水饺",
+            "速冻汤圆",
+            "速冻馄饨"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6666666666666666,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.6666666666666666,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.7653606369886217,
+          "filter_match@3": 1.0,
+          "latency_ms": 75.77689999016002
+        },
+        {
+          "id": "S14",
+          "category": "semantic_recommend",
+          "query": "想吃川味麻辣或者重口味的菜，有哪些经典做法？",
+          "retrieved_dishes": [
+            "麻辣香锅",
+            "水煮肉片",
+            "麻婆豆腐"
+          ],
+          "ground_truth_dishes": [
+            "口水鸡",
+            "宫保鸡丁",
+            "水煮肉片",
+            "水煮鱼",
+            "麻婆豆腐",
+            "麻辣香锅"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.5,
+          "recall@5": 0.5,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.6,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.7227265726449519,
+          "filter_match@3": 1.0,
+          "latency_ms": 63.337799976579845
+        },
+        {
+          "id": "S15",
+          "category": "semantic_recommend",
+          "query": "家里只有土豆和青椒或酸辣调料，适合做什么快手菜？",
+          "retrieved_dishes": [
+            "油泼辣子",
+            "蒜香酱油"
+          ],
+          "ground_truth_dishes": [
+            "拔丝土豆",
+            "茄子炖土豆",
+            "酸辣土豆丝"
+          ],
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "capped_recall@3": 0.0,
+          "capped_recall@5": 0.0,
+          "precision@3": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@3": 0.0,
+          "ndcg@5": 0.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 86.2788999802433
+        },
+        {
+          "id": "M01",
+          "category": "metadata_filter",
+          "query": "推荐几道简单的素菜",
+          "retrieved_dishes": [
+            "油醋爆蛋",
+            "凉拌豆腐",
+            "蚝油生菜",
+            "炒青菜",
+            "蒜蓉西兰花"
+          ],
+          "ground_truth_dishes": [
+            "凉拌木耳",
+            "凉拌莴笋",
+            "凉拌豆腐",
+            "凉拌金针菇",
+            "微波炉鸡蛋羹",
+            "松仁玉米",
+            "水油焖蔬菜",
+            "油醋爆蛋",
+            "洋葱炒鸡蛋",
+            "清炒花菜",
+            "炒青菜",
+            "白灼菜心",
+            "糖拌西红柿",
+            "素炒豆角",
+            "芹菜拌茶树菇",
+            "莴笋叶煎饼",
+            "菠菜炒鸡蛋",
+            "蒜蓉空心菜",
+            "蒜蓉西兰花",
+            "蚝油生菜",
+            "西红柿炒鸡蛋",
+            "西红柿豆腐汤羹",
+            "西葫芦炒鸡蛋",
+            "话梅煮毛豆",
+            "酸辣土豆丝",
+            "金针菇日本豆腐煲",
+            "陕北熬豆角",
+            "雷椒皮蛋",
+            "鸡蛋火腿炒黄瓜",
+            "鸡蛋羹"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.1,
+          "recall@5": 0.16666666666666666,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 64.57469996530563
+        },
+        {
+          "id": "M02",
+          "category": "metadata_filter",
+          "query": "有哪些非常简单的素菜可以凉拌？",
+          "retrieved_dishes": [
+            "凉拌油麦菜",
+            "凉拌黄瓜"
+          ],
+          "ground_truth_dishes": [
+            "凉拌油麦菜",
+            "凉拌黄瓜"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 43.72229997534305
+        },
+        {
+          "id": "M03",
+          "category": "metadata_filter",
+          "query": "推荐几道中等难度的汤品",
+          "retrieved_dishes": [
+            "昂刺鱼豆腐汤",
+            "羊肉汤",
+            "勾芡香菇汤",
+            "玉米排骨汤",
+            "番茄牛肉蛋花汤"
+          ],
+          "ground_truth_dishes": [
+            "勾芡香菇汤",
+            "昂刺鱼豆腐汤",
+            "玉米排骨汤",
+            "番茄牛肉蛋花汤",
+            "皮蛋瘦肉粥",
+            "羊肉汤",
+            "陈皮排骨汤"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.42857142857142855,
+          "recall@5": 0.7142857142857143,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 44.89590000594035
+        },
+        {
+          "id": "M04",
+          "category": "metadata_filter",
+          "query": "有哪些非常简单的早餐推荐？",
+          "retrieved_dishes": [
+            "微波炉荷包蛋",
+            "牛奶燕麦",
+            "吐司果酱",
+            "金枪鱼酱三明治"
+          ],
+          "ground_truth_dishes": [
+            "吐司果酱",
+            "微波炉荷包蛋",
+            "微波炉蛋糕",
+            "牛奶燕麦",
+            "空气炸锅面包片",
+            "金枪鱼酱三明治"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.5,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.8,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8687949224876582,
+          "filter_match@3": 1.0,
+          "latency_ms": 36.405299964826554
+        },
+        {
+          "id": "M05",
+          "category": "metadata_filter",
+          "query": "想做一道困难的水产，比如蟹或鱼有什么？",
+          "retrieved_dishes": [
+            "水煮鱼",
+            "咖喱炒蟹",
+            "烤鱼",
+            "糖醋鲤鱼"
+          ],
+          "ground_truth_dishes": [
+            "咖喱炒蟹",
+            "水煮鱼",
+            "烤鱼",
+            "糖醋鲤鱼",
+            "红烧鱼",
+            "红烧鱼头",
+            "红烧鲤鱼",
+            "葱油桂鱼",
+            "香煎翘嘴鱼"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.4444444444444444,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.8,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8687949224876582,
+          "filter_match@3": 1.0,
+          "latency_ms": 107.89909999584779
+        },
+        {
+          "id": "M06",
+          "category": "metadata_filter",
+          "query": "推荐几道简单的饮品",
+          "retrieved_dishes": [
+            "冬瓜茶",
+            "奶茶",
+            "杨枝甘露",
+            "可乐桶"
+          ],
+          "ground_truth_dishes": [
+            "冬瓜茶",
+            "冰粉",
+            "可乐桶",
+            "奶茶",
+            "杨枝甘露",
+            "耙耙柑茶",
+            "金汤力",
+            "金菲士",
+            "长岛冰茶"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.4444444444444444,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.8,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8687949224876582,
+          "filter_match@3": 1.0,
+          "latency_ms": 40.75740004191175
+        },
+        {
+          "id": "M07",
+          "category": "metadata_filter",
+          "query": "有哪些简单的半成品做法？",
+          "retrieved_dishes": [
+            "炸薯条",
+            "速冻馄饨"
+          ],
+          "ground_truth_dishes": [
+            "炸薯条",
+            "空气炸锅鸡翅中",
+            "速冻馄饨"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6666666666666666,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.6666666666666666,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.7653606369886217,
+          "filter_match@3": 1.0,
+          "latency_ms": 51.643299986608326
+        },
+        {
+          "id": "M08",
+          "category": "metadata_filter",
+          "query": "推荐几道中等难度的半成品，比如羊排或蛋挞",
+          "retrieved_dishes": [
+            "懒人蛋挞"
+          ],
+          "ground_truth_dishes": [
+            "凉皮",
+            "懒人蛋挞",
+            "空气炸锅羊排"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.3333333333333333,
+          "capped_recall@3": 0.3333333333333333,
+          "capped_recall@5": 0.3333333333333333,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.46927872602275644,
+          "ndcg@5": 0.46927872602275644,
+          "filter_match@3": 1.0,
+          "latency_ms": 58.52329998742789
+        },
+        {
+          "id": "M09",
+          "category": "metadata_filter",
+          "query": "有哪些简单的调料配方？",
+          "retrieved_dishes": [
+            "炸串酱料",
+            "蒜香酱油",
+            "糖醋汁",
+            "油酥"
+          ],
+          "ground_truth_dishes": [
+            "油酥",
+            "炸串酱料",
+            "糖醋汁",
+            "草莓酱",
+            "蒜香酱油"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6,
+          "recall@5": 0.8,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.8,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8687949224876582,
+          "filter_match@3": 1.0,
+          "latency_ms": 33.69440004462376
+        },
+        {
+          "id": "M10",
+          "category": "metadata_filter",
+          "query": "推荐几道困难的甜品，比如提拉米苏或奶冻",
+          "retrieved_dishes": [
+            "提拉米苏",
+            "酸奶意式奶冻"
+          ],
+          "ground_truth_dishes": [
+            "咖啡椰奶冻",
+            "提拉米苏",
+            "酸奶意式奶冻"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6666666666666666,
+          "recall@5": 0.6666666666666666,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.6666666666666666,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.7653606369886217,
+          "filter_match@3": 1.0,
+          "latency_ms": 62.767299998085946
+        },
+        {
+          "id": "M11",
+          "category": "metadata_filter",
+          "query": "有哪些非常困难的主食挑战？",
+          "retrieved_dishes": [
+            "基础牛奶面包",
+            "手工水饺"
+          ],
+          "ground_truth_dishes": [
+            "基础牛奶面包",
+            "手工水饺"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 1.0,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 1.0,
+          "filter_match@3": 1.0,
+          "latency_ms": 127.54560000030324
+        },
+        {
+          "id": "M12",
+          "category": "metadata_filter",
+          "query": "推荐几道中等难度的荤菜，适合下饭的鸡翅或红烧肉",
+          "retrieved_dishes": [
+            "可乐鸡翅",
+            "简易红烧肉",
+            "土豆炖排骨"
+          ],
+          "ground_truth_dishes": [
+            "可乐鸡翅",
+            "孜然牛肉",
+            "尖椒炒牛肉",
+            "水煮牛肉",
+            "湖南家常红烧肉",
+            "烤鸡翅",
+            "简易红烧肉",
+            "麻婆豆腐"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.25,
+          "recall@5": 0.25,
+          "capped_recall@3": 0.6666666666666666,
+          "capped_recall@5": 0.4,
+          "precision@3": 0.6666666666666666,
+          "mrr@5": 1.0,
+          "ndcg@3": 0.7653606369886217,
+          "ndcg@5": 0.5531464700081437,
+          "filter_match@3": 1.0,
+          "latency_ms": 104.4170000241138
+        },
+        {
+          "id": "M13",
+          "category": "metadata_filter",
+          "query": "有哪些简单的汤品推荐？",
+          "retrieved_dishes": [
+            "紫菜蛋花汤",
+            "米粥",
+            "西红柿鸡蛋汤",
+            "金针菇汤"
+          ],
+          "ground_truth_dishes": [
+            "小米粥",
+            "米粥",
+            "紫菜蛋花汤",
+            "西红柿鸡蛋汤",
+            "金针菇汤"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6,
+          "recall@5": 0.8,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.8,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8687949224876582,
+          "filter_match@3": 1.0,
+          "latency_ms": 46.743800048716366
+        },
+        {
+          "id": "M14",
+          "category": "metadata_filter",
+          "query": "推荐几道非常简单的饮品",
+          "retrieved_dishes": [
+            "酸梅汤（半成品加工）",
+            "砂糖椰子冰沙",
+            "柠檬水"
+          ],
+          "ground_truth_dishes": [
+            "奇异果菠菜特调",
+            "柠檬水",
+            "砂糖椰子冰沙",
+            "酸梅汤（半成品加工）"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.75,
+          "recall@5": 0.75,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.75,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.8318724637288826,
+          "filter_match@3": 1.0,
+          "latency_ms": 39.73329998552799
+        },
+        {
+          "id": "M15",
+          "category": "metadata_filter",
+          "query": "有哪些困难的荤菜，比如排骨或鸡丁？",
+          "retrieved_dishes": [
+            "宫保鸡丁",
+            "醉排骨",
+            "酱排骨"
+          ],
+          "ground_truth_dishes": [
+            "宫保鸡丁",
+            "糖醋排骨",
+            "酱排骨",
+            "醉排骨",
+            "鱼香肉丝"
+          ],
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "recall@3": 0.6,
+          "recall@5": 0.6,
+          "capped_recall@3": 1.0,
+          "capped_recall@5": 0.6,
+          "precision@3": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@3": 1.0,
+          "ndcg@5": 0.7227265726449519,
+          "filter_match@3": 1.0,
+          "latency_ms": 176.51899997144938
+        }
+      ]
+    }
+  ],
+  "dataset_size": 60,
+  "device": "cuda"
+}
